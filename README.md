@@ -1,5 +1,10 @@
 # Grasscutter Resource
 
+> [!IMPORTANT]
+> **This repository is no longer updated.** The resource pack continues at
+> [propanisen/Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource), with its
+> full history and at the same address as before.
+
 The resource pack for [Grasscutter](https://github.com/propanisen/Grasscutter): the
 version-bound game data the server reads at runtime (Excel tables, BinOutput configs, scene
 scripts and text maps). Its base is game version 7.2, with the 7.3.0 data update merged in: 7.3
